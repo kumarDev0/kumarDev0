@@ -1,7 +1,7 @@
 # Hi 👋 I'm Deepak Kumar (kumarDev)
 
 🎓 Final Year Student  
-💻 Aspiring Full Stack Developer  
+💻 Aspiring Product Engineer | T-Shaped Developer 
 🚀 Currently diving deep into JavaScript  
 
 ---
@@ -11,6 +11,7 @@
 - JavaScript (Deep Dive)
 - React.js
 - Node.js + Express
+- Nest.js
 - DevOps
 - Next.js
 - TypeScript
@@ -20,7 +21,7 @@
 
 ## 🎯 My Goal
 
-Become a strong **Full Stack Engineer** and build impactful applications.
+Become a strong **Product Engineer | T-shaped Developer** and build impactful applications.
 
 ---
 
