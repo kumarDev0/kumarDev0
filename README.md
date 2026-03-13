@@ -1,7 +1,7 @@
 # Hi 👋 I'm Deepak Kumar (kumarDev)
 
 🎓 Final Year Student  
-💻 Aspiring Product Engineer | T-Shaped Developer 
+💻 Aspiring AI Product Engineer | AI T-Shaped Developer 
 🚀 Currently diving deep into JavaScript  
 
 ---
