@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋 I'm Deepak Kumar (kumarDev)
 
-<!--
-**kumarDev0/kumarDev0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year Student  
+💻 Aspiring Full Stack Developer  
+🚀 Currently diving deep into JavaScript  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Current Learning Journey
+
+- JavaScript (Deep Dive)
+- React.js
+- Node.js + Express
+- DevOps
+- Next.js
+- TypeScript
+- GenAI
+
+---
+
+## 🎯 My Goal
+
+Become a strong **Full Stack Engineer** and build impactful applications.
+
+---
+
+## 🔥 Learning in Public
+
+I believe in learning in public, so I document my coding journey and share my progress on GitHub.
