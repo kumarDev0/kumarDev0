@@ -1,21 +1,21 @@
 
 <!-- =====================================================
-     KUMAR DEV | PREMIUM GITHUB PROFILE
-     Theme: Charcoal • Metallic Gold • Neon Accents
-     Repository: kumarDev0/kumarDev0
+     KUMAR DEV | PREMIUM GITHUB PROFILE V5
+     Charcoal • Graphite • Metallic Gold • Neon Accents
+     GitHub: kumarDev0
 ====================================================== -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=12&color=0:BD8C32,50:F5D783,100:BD8C32" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:101216,25:202329,55:29221B,80:15191F,100:101216&text=KUMAR%20DEV&fontSize= sixty&fontColor=F5D783&fontAlignY=40&desc=AI%20PRODUCT%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descSize=16&descColor=E4E7ED&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:101216,25:202329,55:29221B,80:15191F,100:101216&text=KUMAR%20DEV&fontSize=60&fontColor=F5D783&fontAlignY=40&desc=AI%20PRODUCT%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descSize=16&descColor=E4E7ED&descAlignY=62&animation=fadeIn" />
 
 <a href="https://github.com/kumarDev0">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=E8C36A&center=true&vCenter=true&width=750&lines=Building+Software+That+Solves+Real+Problems;Engineering+Modern+Web+Applications;Exploring+AI+%26+Intelligent+Systems;From+Concept+to+Deployment." />
 </a>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20SOFTWARE%20ENGINEERING-C9A34E?style=for-the-badge&labelColor=17191E" />
 <img src="https://img.shields.io/badge/BUILD-FULL--STACK%20APPLICATIONS-00B8D9?style=for-the-badge&labelColor=17191E" />
@@ -26,8 +26,17 @@
 <a href="https://github.com/kumarDev0">
 <img src="https://img.shields.io/badge/GitHub-kumarDev0-FFFFFF?style=flat-square&logo=github&logoColor=black" />
 </a>
-<a href="https://github.com/kumarDev0?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-Repositories-E8C36A?style=flat-square&logo=github&logoColor=black" />
+<a href="https://www.linkedin.com/in/kumardev0">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://x.com/KumarDevmn">
+<img src="https://img.shields.io/badge/X-Follow-FFFFFF?style=flat-square&logo=x&logoColor=black" />
+</a>
+
+<br/><br/>
+
+<a href="mailto:kumar.dev.developer369@gmail.com">
+<img src="https://img.shields.io/badge/✉%20BUSINESS%20INQUIRIES-kumar.dev.developer369%40gmail.com-C9A34E?style=for-the-badge&labelColor=17191E" />
 </a>
 
 </div>
@@ -281,26 +290,37 @@ I'm particularly interested in the intersection of software engineering and arti
 
 ---
 
-## 🤝 CONNECT & COLLABORATE
+## ✉️ CONTACT & PROFESSIONAL NETWORK
 
 <div align="center">
 
-**Interested in building something meaningful together?**
-
-Open to connecting with founders, software teams, agencies, and developers working on real-world products.
+**Let's connect, collaborate, and build something meaningful.**
 
 <br/>
 
-<a href="https://github.com/kumarDev0">
-<img src="https://img.shields.io/badge/GITHUB-18191D?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" />
+<a href="mailto:kumar.dev.developer369@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-BUSINESS%20INQUIRIES-C9A34E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=17191E" />
 </a>
 
 <br/><br/>
 
-<sub>Replace the LinkedIn link above with your actual profile URL.</sub>
+<a href="https://www.linkedin.com/in/kumardev0">
+<img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://x.com/KumarDevmn">
+<img src="https://img.shields.io/badge/X-FOLLOW%20MY%20JOURNEY-FFFFFF?style=for-the-badge&logo=x&logoColor=black" />
+</a>
+
+<a href="https://github.com/kumarDev0">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-242832?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="mailto:kumar.dev.developer369@gmail.com">
+<strong>kumar.dev.developer369@gmail.com</strong>
+</a>
 
 <br/><br/>
 
