@@ -1,156 +1,179 @@
 
-<!-- =====================================================
-     KUMAR DEV | PREMIUM MULTICOLOR GITHUB PROFILE
-====================================================== -->
+<!-- ==================================================
+     KUMAR DEV | PREMIUM AI ENGINEER PROFILE
+     PREMIUM MULTICOLOR EDITION
+=================================================== -->
 
 <div align="center">
 
-  <h1>Hey, I'm Kumar Dev 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090B1A,30:252B70,65:5725A5,100:007F9E&text=KUMAR%20DEV&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20PRODUCT%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=16&animation=fadeIn" />
 
-  <h3>AI Product Engineer | Full-Stack Developer</h3>
+<a href="https://github.com/kumarDev0">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Software+Products;Engineering+Scalable+Backend+Systems;Exploring+AI+Agents+%26+Automation;Turning+Ideas+Into+Working+Products" />
+</a>
 
-  <p>
-    Building intelligent software, scalable backend systems
-    and AI-powered applications.
-  </p>
+<br/>
 
-  <a href="https://github.com/kumarDev0">
-    <img src="https://img.shields.io/badge/GitHub-kumarDev0-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/AI-Engineering-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Full--Stack-Development-007ACC?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Open_to-Collaboration-00A86B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-Product%20Engineering-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Full--Stack-Development-06B6D4?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Backend-Engineering-22C55E?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 
 </div>
 
 ---
 
-## ✨ About Me
+## ◈ ABOUT ME
 
-I'm an independent software developer focused on building practical software products, full-stack applications and AI-powered solutions.
+I'm **Kumar Dev**, an independent software developer focused on building full-stack applications, scalable backend systems and AI-powered products.
 
-I enjoy working across the complete development lifecycle — from understanding problems and designing backend systems to building interfaces, integrating APIs and deploying applications.
+I enjoy transforming ideas into functional software — combining engineering fundamentals, modern web technologies and AI capabilities.
 
-- 🚀 Building full-stack applications and SaaS products.
+- 🚀 Building practical software products and SaaS applications.
 - ⚙️ Developing backend systems and REST APIs.
 - 🤖 Exploring AI agents, LLM integrations and automation.
-- 🧩 Solving practical software engineering problems.
-- 🌍 Interested in international remote opportunities and collaborations.
+- 🧩 Solving real-world software engineering challenges.
+- 🌐 Interested in international collaborations and remote opportunities.
 
 ---
 
-## 🛠️ Technology Stack
+## ◈ ENGINEERING TOOLKIT
 
-### Languages & Development
+### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,java,html,css" />
+<img src="https://skillicons.dev/icons?i=js,ts,java" />
 </p>
 
-### Frontend
+### 🎨 Frontend Engineering
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
 </p>
 
-### Backend & Database
+### ⚡ Backend & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" />
 </p>
 
-### Tools & Platforms
+### 🧰 Developer Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
 </p>
 
 ---
 
-## 🧠 AI & Product Engineering
+## ◈ AI & INTELLIGENT SYSTEMS
 
-<p>
-  <img src="https://img.shields.io/badge/LLM_Integrations-6C63FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI_Agents-00A6A6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-7B2CBF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Workflow_Automation-FF8C42?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI_Powered_Applications-2563EB?style=for-the-badge"/>
-</p>
+<div align="center">
 
-My focus is on combining software engineering with AI capabilities to build useful, maintainable and scalable products.
+<img src="https://img.shields.io/badge/LLM%20Integration-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Agents-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Workflow%20Automation-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Applications-2563EB?style=for-the-badge"/>
+
+</div>
+
+My engineering interests include AI-powered applications, intelligent workflows, API integrations and agent-based systems.
 
 ---
 
-## 🚀 Featured Projects
+## ◈ SELECTED PROJECTS
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🟢 YoungFreedom
+<h3>🟢 YoungFreedom</h3>
 
-Full-stack job platform project.
+Full-stack job platform.
 
-**Focus:** Web application development and backend engineering.
+**Engineering focus**
+- Web application development
+- Backend architecture
+- Business workflows
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/kumarDev0/youngFreedom)
+<a href="https://github.com/kumarDev0/youngFreedom">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-22C55E?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🦷 Dental SaaS
+<h3>🦷 Dental SaaS</h3>
 
 Dental business software project.
 
-**Focus:** SaaS application development.
+**Engineering focus**
+- SaaS development
+- Multi-client architecture
+- Web application systems
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/kumarDev0/dental-saas)
+<a href="https://github.com/kumarDev0/dental-saas">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏡 Interior Designer SaaS
+<h3>🏡 Interior Designer SaaS</h3>
 
-Software project for interior design businesses.
+Business-oriented software project.
 
-**Focus:** Business-oriented application development.
+**Engineering focus**
+- Application development
+- Business workflows
+- Product engineering
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/kumarDev0/Interier-Designer-saas)
+<a href="https://github.com/kumarDev0/Interier-Designer-saas">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🍽️ Zest Ember Restaurant
+<h3>🍽️ Zest Ember Restaurant</h3>
 
 Restaurant web application.
 
-**Focus:** Full-stack web development.
+**Engineering focus**
+- Web development
+- User interface
+- Application functionality
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/kumarDev0/zest-ember-restaurant)
+<a href="https://github.com/kumarDev0/zest-ember-restaurant">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-F59E0B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 👥 PeoplePerDay
+<h3>👥 PeoplePerDay</h3>
 
 Independent software project.
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/kumarDev0/peopleperday)
+<a href="https://github.com/kumarDev0/peopleperday">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚡ AnswerFirst
+<h3>⚡ AnswerFirst</h3>
 
 Independent software project.
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/kumarDev0/answerfirst)
+<a href="https://github.com/kumarDev0/answerfirst">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -158,48 +181,50 @@ Independent software project.
 
 ---
 
-## 📊 GitHub Analytics
+## ◈ GITHUB PERFORMANCE
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarDev0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarDev0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarDev0&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarDev0&layout=compact&theme=tokyonight&hide_border=true"/>
 
-  <br/><br/>
+<br/><br/>
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=kumarDev0&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=kumarDev0&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🟩 Contribution Activity
+## ◈ CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kumarDev0&theme=tokyo-night&hide_border=true&area=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kumarDev0&theme=tokyo-night&hide_border=true&area=true&custom_title=Development%20Activity"/>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## ◈ CONNECT WITH ME
 
 <div align="center">
 
-  <a href="https://github.com/kumarDev0">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://github.com/kumarDev0">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-  <!-- Add your actual LinkedIn URL here -->
-  <!-- Add your actual X profile URL here -->
-  <!-- Add your portfolio URL here -->
+<!-- Add your real LinkedIn URL -->
+<!-- Add your real X profile URL -->
+<!-- Add your portfolio URL when available -->
 
-  <br/><br/>
+<br/><br/>
 
-  **Building. Learning. Shipping. Improving.**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:007F9E,50:5725A5,100:090B1A&section=footer"/>
 
-  <sub>Thanks for visiting my profile! ⭐</sub>
+**BUILD • INNOVATE • SHIP • IMPROVE**
+
+<sub>Thanks for visiting my GitHub profile.</sub>
 
 </div>
