@@ -1,36 +1,37 @@
 
-<!-- =====================================================
-     KUMAR DEV | PREMIUM GITHUB PROFILE V5
-     Charcoal • Graphite • Metallic Gold • Neon Accents
+<!-- =========================================================
+     KUMAR DEV | GITHUB PROFILE README V6
+     PREMIUM AI PRODUCT ENGINEER EDITION
+     Charcoal | Graphite | Metallic Gold | Neon Accents
      GitHub: kumarDev0
-====================================================== -->
+========================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=12&color=0:BD8C32,50:F5D783,100:BD8C32" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=10&color=0:9F7429,45:F5D783,100:9F7429" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:101216,25:202329,55:29221B,80:15191F,100:101216&text=KUMAR%20DEV&fontSize=60&fontColor=F5D783&fontAlignY=40&desc=AI%20PRODUCT%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descSize=16&descColor=E4E7ED&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:101216,25:202329,50:29221B,75:151B27,100:101216&text=KUMAR%20DEV&fontSize=60&fontColor=F5D783&fontAlignY=39&desc=AI%20PRODUCT%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descSize=16&descColor=E4E7ED&descAlignY=61&animation=fadeIn" />
 
 <a href="https://github.com/kumarDev0">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=E8C36A&center=true&vCenter=true&width=750&lines=Building+Software+That+Solves+Real+Problems;Engineering+Modern+Web+Applications;Exploring+AI+%26+Intelligent+Systems;From+Concept+to+Deployment." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=E8C36A&center=true&vCenter=true&width=800&lines=Building+AI-Powered+Software+Products;Engineering+Intelligent+Applications;Full-Stack+%7C+Backend+%7C+AI+Integration;From+Concept+to+Deployment." />
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20SOFTWARE%20ENGINEERING-C9A34E?style=for-the-badge&labelColor=17191E" />
-<img src="https://img.shields.io/badge/BUILD-FULL--STACK%20APPLICATIONS-00B8D9?style=for-the-badge&labelColor=17191E" />
-<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS%20INNOVATION-8B5CF6?style=for-the-badge&labelColor=17191E" />
+<img src="https://img.shields.io/badge/IDENTITY-AI%20PRODUCT%20ENGINEER-C9A34E?style=for-the-badge&labelColor=17191E" />
+<img src="https://img.shields.io/badge/ENGINEERING-FULL--STACK%20%26%20BACKEND-00B8D9?style=for-the-badge&labelColor=17191E" />
+<img src="https://img.shields.io/badge/FOCUS-INTELLIGENT%20SOFTWARE-8B5CF6?style=for-the-badge&labelColor=17191E" />
 
 <br/><br/>
 
 <a href="https://github.com/kumarDev0">
-<img src="https://img.shields.io/badge/GitHub-kumarDev0-FFFFFF?style=flat-square&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/GITHUB-kumarDev0-FFFFFF?style=flat-square&logo=github&logoColor=black" />
 </a>
 <a href="https://www.linkedin.com/in/kumardev0">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://x.com/KumarDevmn">
-<img src="https://img.shields.io/badge/X-Follow-FFFFFF?style=flat-square&logo=x&logoColor=black" />
+<img src="https://img.shields.io/badge/X-FOLLOW-FFFFFF?style=flat-square&logo=x&logoColor=black" />
 </a>
 
 <br/><br/>
@@ -45,9 +46,9 @@
 
 <div align="center">
 
-# ◈ ENGINEERING WITH PURPOSE
+# ◈ ENGINEERING INTELLIGENCE INTO SOFTWARE
 
-**Ideas are everywhere. Execution makes the difference.**
+**Build intelligently. Engineer thoughtfully. Deliver meaningfully.**
 
 </div>
 
@@ -55,9 +56,9 @@
 
 I'm an independent software developer focused on building practical digital products, full-stack applications, backend systems, and AI-powered solutions.
 
-My development approach is simple: understand the problem, design the solution, build the system, and make it usable.
+My interests sit at the intersection of software engineering and artificial intelligence — transforming ideas into usable applications through thoughtful architecture, reliable backend systems, and intelligent integrations.
 
-I enjoy working across the software development lifecycle — from application architecture and API development to database integration, debugging, and deployment.
+I enjoy working across the product development lifecycle, from understanding requirements and designing application architecture to API development, database integration, debugging, and deployment.
 
 <table>
 <tr>
@@ -65,22 +66,22 @@ I enjoy working across the software development lifecycle — from application a
 
 ### ✦ What I Build
 
-- Full-stack web applications
-- Backend services and REST APIs
-- Business-focused SaaS products
-- AI-integrated applications
-- Practical automation solutions
+- AI-powered applications
+- Full-stack web products
+- Backend services and APIs
+- Business-focused SaaS platforms
+- Intelligent workflow solutions
 
 </td>
 <td width="50%" valign="top">
 
-### ✦ What I Focus On
+### ✦ How I Engineer
 
-- Clean and maintainable code
-- Backend logic and architecture
-- Database-driven applications
-- Real-world problem solving
-- Continuous technical improvement
+- Problem-first development
+- Scalable application architecture
+- Database-driven systems
+- Practical AI integrations
+- Deployment and debugging
 
 </td>
 </tr>
@@ -88,42 +89,99 @@ I enjoy working across the software development lifecycle — from application a
 
 ---
 
-## ⚡ TECHNOLOGY ECOSYSTEM
+## ⚡ AI PRODUCT ENGINEERING ECOSYSTEM
 
 <div align="center">
 
-### 🟡 Languages
+<img src="https://img.shields.io/badge/ENGINEERING%20MINDSET-AI--FIRST%20%7C%20PRODUCT--DRIVEN-C9A34E?style=for-the-badge&labelColor=17191E" />
 
-<img src="https://skillicons.dev/icons?i=js,ts,java" />
+<br/><br/>
+
+### 🧠 01 — AI & INTELLIGENT SYSTEMS
+
+<img src="https://img.shields.io/badge/LLM%20INTEGRATION-8B5CF6?style=for-the-badge&labelColor=17191E" />
+<img src="https://img.shields.io/badge/AI%20AGENTS-00B8D9?style=for-the-badge&labelColor=17191E" />
+<img src="https://img.shields.io/badge/RAG%20SYSTEMS-00B894?style=for-the-badge&labelColor=17191E" />
+<img src="https://img.shields.io/badge/AI%20AUTOMATION-FF9F43?style=for-the-badge&labelColor=17191E" />
+
+<br/><br/>
+
+### 🔷 02 — AI APPLICATION DEVELOPMENT
+
+<img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-9B83FF?style=flat-square" />
+<img src="https://img.shields.io/badge/LLM%20API%20INTEGRATION-00B8D9?style=flat-square" />
+<img src="https://img.shields.io/badge/TOOL%20CALLING-C9A34E?style=flat-square" />
+<img src="https://img.shields.io/badge/AGENTIC%20WORKFLOWS-00B894?style=flat-square" />
+<img src="https://img.shields.io/badge/VOICE%20AI-FF8C42?style=flat-square" />
+
+<br/><br/>
+
+### 🟡 03 — PROGRAMMING & APPLICATION ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=js,ts,java,react,nextjs,html,css,tailwind&perline=8" />
+
+<br/><br/>
+
+### 🟢 04 — BACKEND & API ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&perline=8" />
 
 <br/>
 
-### 🔵 Frontend Engineering
+<img src="https://img.shields.io/badge/REST%20APIs-00B894?style=flat-square" />
+<img src="https://img.shields.io/badge/AUTHENTICATION-00B894?style=flat-square" />
+<img src="https://img.shields.io/badge/BACKEND%20ARCHITECTURE-00B894?style=flat-square" />
+<img src="https://img.shields.io/badge/REAL--TIME%20SYSTEMS-00B894?style=flat-square" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+<br/><br/>
+
+### 🗄️ 05 — DATABASES & DATA SYSTEMS
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&perline=8" />
 
 <br/>
 
-### 🟢 Backend & Database
+<img src="https://img.shields.io/badge/DATA%20MODELING-3B82F6?style=flat-square" />
+<img src="https://img.shields.io/badge/DATABASE%20DESIGN-3B82F6?style=flat-square" />
+<img src="https://img.shields.io/badge/VECTOR%20SEARCH-3B82F6?style=flat-square" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+<br/><br/>
+
+### 🛠️ 06 — DEVOPS, CLOUD & DEPLOYMENT
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel&perline=8" />
 
 <br/>
 
-### 🟣 Tools & Development
+<img src="https://img.shields.io/badge/CI%2FCD-FF9F43?style=flat-square" />
+<img src="https://img.shields.io/badge/CLOUD%20DEPLOYMENT-FF9F43?style=flat-square" />
+<img src="https://img.shields.io/badge/PRODUCTION%20DEBUGGING-FF9F43?style=flat-square" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
+<br/><br/>
+
+### 🟣 07 — PRODUCT ENGINEERING & DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=vscode,postman,figma,npm&perline=8" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/END--TO--END%20PRODUCT%20DEVELOPMENT-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/SYSTEM%20DESIGN-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/SOFTWARE%20ARCHITECTURE-8B5CF6?style=flat-square" />
 
 </div>
 
 ---
 
-## 🏆 SELECTED PROJECTS
+## 🏆 SELECTED SOFTWARE PROJECTS
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-FLAGSHIP%20PROJECT-C9A34E?style=for-the-badge&labelColor=17191E" />
-<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-REAL%20BUILD%20WORK-242832?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-REAL%20BUILD%20WORK-C9A34E?style=for-the-badge&labelColor=17191E" />
+
+<br/><br/>
+
+**Selected projects from my independent software development portfolio.**
 
 </div>
 
@@ -131,9 +189,9 @@ I enjoy working across the software development lifecycle — from application a
 <tr>
 <td width="50%" valign="top">
 
-<h3>🟢 YoungFreedom</h3>
+### 🟢 YoungFreedom
 
-<img src="https://img.shields.io/badge/PROJECT-RECRUITMENT%20PLATFORM-00B894?style=flat-square" />
+<img src="https://img.shields.io/badge/RECRUITMENT%20PLATFORM-00B894?style=flat-square" />
 
 A job and recruitment-focused platform built around job seeker and recruiter workflows.
 
@@ -150,9 +208,9 @@ A job and recruitment-focused platform built around job seeker and recruiter wor
 </td>
 <td width="50%" valign="top">
 
-<h3>🦷 Dental SaaS</h3>
+### 🦷 Dental SaaS
 
-<img src="https://img.shields.io/badge/PROJECT-CLINIC%20SOFTWARE-00B8D9?style=flat-square" />
+<img src="https://img.shields.io/badge/CLINIC%20SOFTWARE-00B8D9?style=flat-square" />
 
 A dental clinic-oriented software project designed around digital workflows.
 
@@ -172,9 +230,9 @@ A dental clinic-oriented software project designed around digital workflows.
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏠 Interior Designer SaaS</h3>
+### 🏠 Interior Designer SaaS
 
-<img src="https://img.shields.io/badge/PROJECT-DESIGN%20BUSINESS-BA8CFF?style=flat-square" />
+<img src="https://img.shields.io/badge/DESIGN%20BUSINESS-BA8CFF?style=flat-square" />
 
 A software project focused on interior design business workflows and digital experiences.
 
@@ -185,9 +243,9 @@ A software project focused on interior design business workflows and digital exp
 </td>
 <td width="50%" valign="top">
 
-<h3>🍽️ Zest Ember Restaurant</h3>
+### 🍽️ Zest Ember Restaurant
 
-<img src="https://img.shields.io/badge/PROJECT-RESTAURANT%20APPLICATION-FF9F43?style=flat-square" />
+<img src="https://img.shields.io/badge/RESTAURANT%20APPLICATION-FF9F43?style=flat-square" />
 
 A restaurant-focused web application with a live deployment.
 
@@ -201,9 +259,9 @@ A restaurant-focused web application with a live deployment.
 <tr>
 <td width="50%" valign="top">
 
-<h3>👥 PeoplePerDay</h3>
+### 👥 PeoplePerDay
 
-<img src="https://img.shields.io/badge/PROJECT-WEB%20APPLICATION-35C9A5?style=flat-square" />
+<img src="https://img.shields.io/badge/WEB%20APPLICATION-35C9A5?style=flat-square" />
 
 An independent web application project in my development portfolio.
 
@@ -214,9 +272,9 @@ An independent web application project in my development portfolio.
 </td>
 <td width="50%" valign="top">
 
-<h3>💡 AnswerFirst</h3>
+### 💡 AnswerFirst
 
-<img src="https://img.shields.io/badge/PROJECT-Q%26A%20APPLICATION-9B83FF?style=flat-square" />
+<img src="https://img.shields.io/badge/Q%26A%20APPLICATION-9B83FF?style=flat-square" />
 
 An additional application project from my independent development work.
 
@@ -254,7 +312,7 @@ I'm particularly interested in the intersection of software engineering and arti
 
 ---
 
-## 📈 GITHUB ANALYTICS
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
@@ -274,23 +332,23 @@ I'm particularly interested in the intersection of software engineering and arti
 
 ---
 
-## 🧭 MY DEVELOPMENT PRINCIPLES
+## 🧭 ENGINEERING PRINCIPLES
 
 <div align="center">
 
-| ◈ Principle | ◈ Approach |
+| ◈ PRINCIPLE | ◈ APPROACH |
 |:---|:---|
-| Engineering | Build with purpose |
-| Architecture | Think beyond the first version |
+| AI Engineering | Use intelligence to solve meaningful problems |
+| Product Thinking | Build around real user needs |
+| Architecture | Design beyond the first version |
 | Quality | Prefer maintainable solutions |
-| Learning | Keep improving every day |
 | Execution | Turn ideas into working products |
 
 </div>
 
 ---
 
-## ✉️ CONTACT & PROFESSIONAL NETWORK
+## ✉️ CONNECT & COLLABORATE
 
 <div align="center">
 
@@ -329,3 +387,5 @@ I'm particularly interested in the intersection of software engineering and arti
 <sub>Designed with purpose • Engineered with curiosity • Built for impact</sub>
 
 </div>
+
+<!-- END OF KUMAR DEV PROFILE README -->
