@@ -1,179 +1,126 @@
 
-<!-- ==================================================
-     KUMAR DEV | PREMIUM AI ENGINEER PROFILE
-     PREMIUM MULTICOLOR EDITION
-=================================================== -->
+<!-- ================= PROFILE HERO ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090B1A,30:252B70,65:5725A5,100:007F9E&text=KUMAR%20DEV&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20PRODUCT%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=16&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071A52,35:3B2EFF,70:00C9FF,100:00D68F&text=KUMAR%20DEV&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Product%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=60&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/kumarDev0">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Software+Products;Engineering+Scalable+Backend+Systems;Exploring+AI+Agents+%26+Automation;Turning+Ideas+Into+Working+Products" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Real-World+Software+Products;Backend+Systems+%7C+AI+Integrations;Turning+Ideas+Into+Working+Applications;Always+Learning.+Always+Shipping." alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/AI-Product%20Engineering-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Full--Stack-Development-06B6D4?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Backend-Engineering-22C55E?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<a href="https://github.com/kumarDev0">
+  <img src="https://img.shields.io/badge/GitHub-kumarDev0-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-6C63FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Building-Production%20Projects-00B894?style=for-the-badge" />
 
 </div>
 
 ---
 
-## ◈ ABOUT ME
+## 👋 About Me
 
-I'm **Kumar Dev**, an independent software developer focused on building full-stack applications, scalable backend systems and AI-powered products.
+I'm an independent software developer focused on building practical web applications, backend systems, and AI-powered products.
 
-I enjoy transforming ideas into functional software — combining engineering fundamentals, modern web technologies and AI capabilities.
+I enjoy taking ideas from concept to deployment — designing application architecture, developing APIs, integrating databases, solving technical problems, and shipping usable software.
 
-- 🚀 Building practical software products and SaaS applications.
-- ⚙️ Developing backend systems and REST APIs.
-- 🤖 Exploring AI agents, LLM integrations and automation.
-- 🧩 Solving real-world software engineering challenges.
-- 🌐 Interested in international collaborations and remote opportunities.
-
----
-
-## ◈ ENGINEERING TOOLKIT
-
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,java" />
-</p>
-
-### 🎨 Frontend Engineering
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
-</p>
-
-### ⚡ Backend & Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" />
-</p>
-
-### 🧰 Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
-</p>
+- 🔭 Building full-stack applications and AI-powered products.
+- ⚙️ Interested in backend engineering, APIs, databases, and system design.
+- 🤖 Exploring LLM integrations, AI agents, and workflow automation.
+- 🚀 Focused on shipping reliable, useful software.
+- 🌍 Open to remote opportunities, freelance projects, and technical collaborations.
 
 ---
 
-## ◈ AI & INTELLIGENT SYSTEMS
+## 🧠 Core Technologies
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LLM%20Integration-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Workflow%20Automation-059669?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Applications-2563EB?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,postgres,mysql,html,css,tailwind,git,github,linux,vercel&perline=8" />
 
 </div>
 
-My engineering interests include AI-powered applications, intelligent workflows, API integrations and agent-based systems.
+> Keep only the technologies you can confidently explain and demonstrate in your repositories.
 
 ---
 
-## ◈ SELECTED PROJECTS
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🟢 YoungFreedom</h3>
+### 🟢 YoungFreedom
+**Job Portal & Recruitment Platform**
 
-Full-stack job platform.
+A job-focused platform built to connect job seekers and recruiters.
 
-**Engineering focus**
-- Web application development
-- Backend architecture
-- Business workflows
+- Application and recruitment workflows
+- Backend and database implementation
+- Authentication and access management
 
-<a href="https://github.com/kumarDev0/youngFreedom">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-22C55E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository →](https://github.com/kumarDev0/youngFreedom)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🦷 Dental SaaS</h3>
+### 🦷 Dental SaaS
+**Dental Clinic Management Platform**
 
-Dental business software project.
+A multi-system application concept for dental clinic operations.
 
-**Engineering focus**
-- SaaS development
-- Multi-client architecture
-- Web application systems
+- Clinic-focused application workflows
+- AI and messaging integration work
+- Deployment-oriented project structure
 
-<a href="https://github.com/kumarDev0/dental-saas">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository →](https://github.com/kumarDev0/dental-saas)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏡 Interior Designer SaaS</h3>
+### 🏠 Interior Designer SaaS
+**Interior Design Business Platform**
 
-Business-oriented software project.
+A software project focused on interior design business workflows.
 
-**Engineering focus**
-- Application development
-- Business workflows
-- Product engineering
-
-<a href="https://github.com/kumarDev0/Interier-Designer-saas">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository →](https://github.com/kumarDev0/Interier-Designer-saas)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🍽️ Zest Ember Restaurant</h3>
+### 🍽️ Zest Ember Restaurant
+**Restaurant Web Application**
 
-Restaurant web application.
+A restaurant-focused web application with a live deployment.
 
-**Engineering focus**
-- Web development
-- User interface
-- Application functionality
-
-<a href="https://github.com/kumarDev0/zest-ember-restaurant">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-F59E0B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository →](https://github.com/kumarDev0/zest-ember-restaurant)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>👥 PeoplePerDay</h3>
+### 👥 PeoplePerDay
+**Web Application Project**
 
-Independent software project.
+A software project in my application portfolio.
 
-<a href="https://github.com/kumarDev0/peopleperday">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository →](https://github.com/kumarDev0/peopleperday)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>⚡ AnswerFirst</h3>
+### 💡 AnswerFirst
+**Web Application Project**
 
-Independent software project.
+An additional project from my independent development work.
 
-<a href="https://github.com/kumarDev0/answerfirst">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository →](https://github.com/kumarDev0/answerfirst)
 
 </td>
 </tr>
@@ -181,50 +128,48 @@ Independent software project.
 
 ---
 
-## ◈ GITHUB PERFORMANCE
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumarDev0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kumarDev0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarDev0&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarDev0&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/><br/>
+<br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kumarDev0&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=kumarDev0&theme=tokyonight&hide_border=true" width="75%" />
 
 </div>
 
 ---
 
-## ◈ CONTRIBUTION ACTIVITY
+## 🤖 Areas I'm Exploring
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kumarDev0&theme=tokyo-night&hide_border=true&area=true&custom_title=Development%20Activity"/>
+<img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/AI%20Agents-00B8D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG%20Systems-00A86B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Workflow%20Automation-FF9F1C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Backend%20Architecture-34495E?style=for-the-badge" />
 
 </div>
 
 ---
 
-## ◈ CONNECT WITH ME
+## 🤝 Let's Connect
+
+I'm interested in collaborating with developers, founders, agencies, and teams building useful software products.
 
 <div align="center">
 
 <a href="https://github.com/kumarDev0">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
 </a>
-
-<!-- Add your real LinkedIn URL -->
-<!-- Add your real X profile URL -->
-<!-- Add your portfolio URL when available -->
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:007F9E,50:5725A5,100:090B1A&section=footer"/>
-
-**BUILD • INNOVATE • SHIP • IMPROVE**
-
-<sub>Thanks for visiting my GitHub profile.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D68F,50:00C9FF,100:3B2EFF&height=100&section=footer" width="100%" />
 
 </div>
